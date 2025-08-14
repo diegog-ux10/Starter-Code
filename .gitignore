@@ -1,0 +1,4 @@
+/venv-drf
+*.pyc
+__pycache__
+db.sqlite3
